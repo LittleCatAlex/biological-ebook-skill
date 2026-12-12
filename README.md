@@ -13,6 +13,8 @@
 | **[`sherwood-human-physiology/`](sherwood-human-physiology/)** | *Human Physiology: From Cells to Systems* (6th Edition)<br>by Lauralee Sherwood | **全書 20 章**<br>細胞膜電位、神經與自主神經系統、肌肉生理、心臟與循環、呼吸力學、腎臟水鹽平衡、消化吸收、內分泌與生殖系統 |
 | **[`cooper-cell-biology/`](cooper-cell-biology/)** | *The Cell: A Molecular Approach* (8th Edition)<br>by Geoffrey M. Cooper | **全書 20 章**<br>細胞分子與化學滲透、遺傳訊息流動（轉錄/剪接/轉譯/表觀調控）、核質運輸與胞器轉位、細胞骨架與力學、細胞訊息傳遞、細胞週期、幹細胞凋亡與癌症分子生物學 |
 | **[`janeway-immunobiology/`](janeway-immunobiology/)** | *Janeway's Immunobiology* (9th Edition)<br>by Kenneth Murphy & Casey Weaver | **全書 16 章 + 附錄一**<br>先天免疫、模式辨識(TLR/NLR)、抗原受體重排(V(D)J)、MHC抗原呈遞、淋巴球信號轉導與發育、T細胞與體液免疫整合、黏膜免疫、免疫缺陷(PID/AIDS)、超敏反應I-IV、自身免疫與移植、腫瘤免疫檢查點(PD-1/CTLA-4)、CAR-T、疫苗與免疫學家工具箱(ELISA/FACS/四聚體) |
+| **[`biology-olympiad-lectures/`](biology-olympiad-lectures/)** | 《高中生物奧賽講義（第五版）》上／下冊<br>by 蘇宏鑫 編著 | **全書 7 篇 29 章 + 基礎化學附錄**<br>分子與細胞生物學、植物生物學、動物解剖生理與行為、微生物學、遺傳與演化、生態學、生物技術與基礎化學（全繁體中文台灣標準譯名） |
+| **[`hu-plant-anatomy/`](hu-plant-anatomy/)** | 《植物解剖學》（*Plant Anatomy*）<br>by 胡正海 主編 | **全書 17 章 + 植物解剖學名詞解釋**<br>植物細胞與細胞壁、分生組織、表皮與周皮、薄壁／厚角／厚壁／分泌組織、木質部與韌皮部、根莖葉解剖與異常次生生長、花 ABC 模型、果實與種子發育（全繁體中文台灣標準譯名） |
 
 ---
 
@@ -49,6 +51,8 @@ cp -r taiz-plant-physiology ~/.agents/skills/
 cp -r sherwood-human-physiology ~/.agents/skills/
 cp -r cooper-cell-biology ~/.agents/skills/
 cp -r janeway-immunobiology ~/.agents/skills/
+cp -r biology-olympiad-lectures ~/.agents/skills/
+cp -r hu-plant-anatomy ~/.agents/skills/
 ```
 
 ### 2. 安裝至 Google Antigravity 配置目錄
@@ -59,6 +63,8 @@ Copy-Item -Recurse taiz-plant-physiology "$HOME\.gemini\config\skills\"
 Copy-Item -Recurse sherwood-human-physiology "$HOME\.gemini\config\skills\"
 Copy-Item -Recurse cooper-cell-biology "$HOME\.gemini\config\skills\"
 Copy-Item -Recurse janeway-immunobiology "$HOME\.gemini\config\skills\"
+Copy-Item -Recurse biology-olympiad-lectures "$HOME\.gemini\config\skills\"
+Copy-Item -Recurse hu-plant-anatomy "$HOME\.gemini\config\skills\"
 ```
 
 ---

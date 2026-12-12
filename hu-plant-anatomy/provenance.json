@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "generator": {
+    "name": "book-to-skill",
+    "version": "2.1.0"
+  },
+  "generated_on": "2026-12-12",
+  "extraction_mode": "technical",
+  "total_sources": 1,
+  "sources": [
+    {
+      "filename": "植物解剖學 全 (設書籤).pdf",
+      "sha256": "b53ab972daa190d382f0dd95ae618805a79a16bf752b9afc0219b66947184319",
+      "format": "pdf",
+      "extraction_method": "rapidocr-torch-ppocrv5-server-cuda"
+    }
+  ]
+}
