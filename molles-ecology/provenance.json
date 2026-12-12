@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "generator": {
+    "name": "book-to-skill",
+    "version": "2.1.0"
+  },
+  "generated_on": "2026-12-12",
+  "extraction_mode": "technical",
+  "total_sources": 3,
+  "sources": [
+    {
+      "filename": "生態學概念與應用 (書籤) 1-7 章.pdf",
+      "sha256": "6499a1d422bbfafd60131185a55c7f27b7c64c1ebd0c9bca4bd17ee0f6326b9b",
+      "format": "pdf",
+      "extraction_method": "rapidocr-torch-ppocrv5-server-cuda-2col"
+    },
+    {
+      "filename": "生態學概念與應用(書籤)8-18章.pdf",
+      "sha256": "95c1524288e9d1f9941224d0a573a30b49d02f845df79c8eb6d418e618e62d09",
+      "format": "pdf",
+      "extraction_method": "rapidocr-torch-ppocrv5-server-cuda-2col"
+    },
+    {
+      "filename": "生態學概念與應用(書籤)19-24章.pdf",
+      "sha256": "7a934698806f76021cf5522440dada9b0e10bd590886d566e2d5c73854330506",
+      "format": "pdf",
+      "extraction_method": "rapidocr-torch-ppocrv5-server-cuda-2col"
+    }
+  ]
+}

@@ -15,6 +15,7 @@
 | **[`janeway-immunobiology/`](janeway-immunobiology/)** | *Janeway's Immunobiology* (9th Edition)<br>by Kenneth Murphy & Casey Weaver | **全書 16 章 + 附錄一**<br>先天免疫、模式辨識(TLR/NLR)、抗原受體重排(V(D)J)、MHC抗原呈遞、淋巴球信號轉導與發育、T細胞與體液免疫整合、黏膜免疫、免疫缺陷(PID/AIDS)、超敏反應I-IV、自身免疫與移植、腫瘤免疫檢查點(PD-1/CTLA-4)、CAR-T、疫苗與免疫學家工具箱(ELISA/FACS/四聚體) |
 | **[`biology-olympiad-lectures/`](biology-olympiad-lectures/)** | 《高中生物奧賽講義（第五版）》上／下冊<br>by 蘇宏鑫 編著 | **全書 7 篇 29 章 + 基礎化學附錄**<br>分子與細胞生物學、植物生物學、動物解剖生理與行為、微生物學、遺傳與演化、生態學、生物技術與基礎化學（全繁體中文台灣標準譯名） |
 | **[`hu-plant-anatomy/`](hu-plant-anatomy/)** | 《植物解剖學》（*Plant Anatomy*）<br>by 胡正海 主編 | **全書 17 章 + 植物解剖學名詞解釋**<br>植物細胞與細胞壁、分生組織、表皮與周皮、薄壁／厚角／厚壁／分泌組織、木質部與韌皮部、根莖葉解剖與異常次生生長、花 ABC 模型、果實與種子發育（全繁體中文台灣標準譯名） |
+| **[`molles-ecology/`](molles-ecology/)** | 《生態學：概念與應用》（第七版）<br>by Manuel C. Molles Jr.（趙榮台、金恆鑣總召集） | **全書 7 篇 24 章（含台灣版原創生態資訊學專章）**<br>自然史與陸／水域生物群集區系、族群遺傳與天擇、溫度／水／能量／社會適應、生命表與邏輯斯成長、競爭與捕食互利模型、營養串聯與養分循環、演替／地景／島嶼生物地理、ENSO 與 EML 生態資訊學 |
 
 ---
 
@@ -53,6 +54,7 @@ cp -r cooper-cell-biology ~/.agents/skills/
 cp -r janeway-immunobiology ~/.agents/skills/
 cp -r biology-olympiad-lectures ~/.agents/skills/
 cp -r hu-plant-anatomy ~/.agents/skills/
+cp -r molles-ecology ~/.agents/skills/
 ```
 
 ### 2. 安裝至 Google Antigravity 配置目錄
@@ -65,6 +67,7 @@ Copy-Item -Recurse cooper-cell-biology "$HOME\.gemini\config\skills\"
 Copy-Item -Recurse janeway-immunobiology "$HOME\.gemini\config\skills\"
 Copy-Item -Recurse biology-olympiad-lectures "$HOME\.gemini\config\skills\"
 Copy-Item -Recurse hu-plant-anatomy "$HOME\.gemini\config\skills\"
+Copy-Item -Recurse molles-ecology "$HOME\.gemini\config\skills\"
 ```
 
 ---
